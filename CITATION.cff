@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use PEControlAgent in your research, please cite it as below."
+title: "PEControlAgent"
+type: software
+authors:
+  - name: PEControlAgent Authors
+repository-code: "https://github.com/cgcui/PEControlAgent"
+url: "https://github.com/cgcui/PEControlAgent"
+keywords:
+  - large language models
+  - power electronics
+  - multi-agent systems
+  - controller synthesis
+  - autonomous design
+  - DC-DC converter
+  - hardware-in-the-loop
+license: MIT
+preferred-citation:
+  type: article
+  title: "Autonomous Synthesis of Power Converter Controllers based on Multi-Agent Intelligence and Iterative Closed-Loop Verification"
+  authors:
+    - name: PEControlAgent Authors
+  journal: "Elsevier"
+  year: 2025
+  note: "Under review"

@@ -1,0 +1,6 @@
+Design a DC-DC boost converter controller for voltage regulation under Case I with the following specifications:
+
+- Power electronics device: DC-DC Boost Converter
+- Component parameters: Inductance = 1 mH, Capacitance = 400 μF, Switching frequency = 20 kHz.
+- Operating Condition: Input voltage = 50 V; reference voltage = 100 V; load step: 50 Ω → 100 Ω at t=0.25 s, and 100 Ω → 50 Ω at t=0.5 s; reference voltage step: 100 V → 120 V at t=0.8 s.
+- Control Objective: Overshoot is required to be less than 2%, steady-state error is required to be less than 0.2 V, and integral absolute error is required to be less than 0.5.
